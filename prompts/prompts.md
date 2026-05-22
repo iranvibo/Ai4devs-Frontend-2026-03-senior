@@ -104,3 +104,9 @@ Este endpoint actualiza la etapa del candidato movido. Permite modificar la fase
 
 implementa los test que veas necesarios para dar covertura a esta implementacion.
 guarda el plan en un archivo .md con check box para ver el progreso cuando se implemente en el futuro
+
+PROMP #2
+
+toma el rol de senior front end developer: 
+plan_kanban.md
+ implementa todas las tareas y fases 1 a 1, adjunto un ejemplo de interfaz deseada
